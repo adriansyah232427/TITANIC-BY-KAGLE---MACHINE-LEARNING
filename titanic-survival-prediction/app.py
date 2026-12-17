@@ -775,7 +775,7 @@ def ensure_model_ready(df: pd.DataFrame) -> bool:
     try:
         train_and_evaluate_all_models(
             df=df,
-            use_cv_tuning=True,
+            use_cv_tuning=False,
             save_artifacts=True,
             progress_callback=lambda pct, msg: progress_bar.progress(pct, text=msg),
         )
