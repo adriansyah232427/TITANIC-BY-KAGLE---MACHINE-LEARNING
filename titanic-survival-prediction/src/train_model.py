@@ -118,7 +118,7 @@ def build_model_specs(custom_params: Optional[Dict[str, Any]] = None) -> Dict[st
                     max_depth=cp.get("rf_max_depth", 7),
                     min_samples_split=cp.get("rf_min_samples_split", 4),
                     random_state=42,
-                    n_jobs=-1,
+                    n_jobs=1,
                 )),
             ]),
             "param_grid": {
